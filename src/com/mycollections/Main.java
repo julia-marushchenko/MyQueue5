@@ -32,7 +32,7 @@ public class Main {
         queue.offer(20);
 
         // Printing elements of the queue to console.
-        System.out.println("Queue: " + queue); // Output: [11, 10, 12, 13, 15, 14, 17, 19, 16, 18, 20]
+        System.out.println("Queue: " + queue); // Output: Queue: [11, 10, 12, 13, 15, 14, 17, 19, 16, 18, 20]
 
         // Showing head element of the queue.
         System.out.println("Head of the queue: " + queue.peek()); // Output: Head of the queue: 11
@@ -40,7 +40,7 @@ public class Main {
         // Removing an element from the queue.
         queue.poll();
         // Printing elements of the queue to console.
-        System.out.println("Queue: " + queue); // Output: [10, 12, 13, 15, 14, 17, 19, 16, 18, 20]
+        System.out.println("Queue: " + queue); // Output: Queue: [10, 12, 13, 15, 14, 17, 19, 16, 18, 20]
 
         // Showing head element of the queue.
         System.out.println("Head of the queue: " + queue.peek()); // Output: Head of the queue: 10
